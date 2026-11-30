@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-11-29T18:42:30.406071+00:00",
+  "updatedAt": "2026-11-30T17:03:17.967560+00:00",
   "source": "https://www.hinsonchurch.org/sermonindex",
   "sermons": [
+    {
+      "id": "6b0cafd91f90433035042439",
+      "title": "He Came From Abraham | Genesis 12:1-9",
+      "date": "2026-11-29",
+      "speaker": "Tanner Callison",
+      "passages": [
+        {
+          "book": "Genesis",
+          "reference": "Genesis 12:1-9"
+        }
+      ],
+      "books": [
+        "Genesis"
+      ],
+      "series": [],
+      "url": "https://www.hinsonchurch.org/oursermons/2026-11-29",
+      "audio": "https://static1.squarespace.com/static/5a3989e82278e7f8d47f13a2/t/6b0cb206067bf34661b9634c/1795994189565/hnsn20261129.mp3",
+      "legacyAudio": false
+    },
     {
       "id": "6b036e663774b002e7e95c8f",
       "title": "Pursue Heavenly Rewards | 1 Timothy 6:3-21",
@@ -20,7 +39,7 @@
         "Until I come"
       ],
       "url": "https://www.hinsonchurch.org/oursermons/2026-11-22",
-      "audio": "https://static1.squarespace.com/static/5a3989e82278e7f8d47f13a2/t/6b036e8272b5522d6b71ce40/1795387119382/hnsn20261122.mp3",
+      "audio": "https://static1.squarespace.com/static/5a3989e82278e7f8d47f13a2/t/6b036e8272b5522d6b71ce40/1795993561129/hnsn20261122.mp3",
       "legacyAudio": false
     },
     {
