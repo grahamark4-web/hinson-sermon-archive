@@ -2,7 +2,8 @@ name: Refresh sermon catalog
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 10 * * *'
+    - cron: '30 5 * * 1'
+      timezone: 'America/Los_Angeles'
   push:
     branches: [main]
     paths: ['build_index.py', 'platform_links.py', 'archive_audio.py', 'test_archive_audio.py', 'test_platform_links.py', 'search.js', 'test_search.cjs', 'build_themes.py', 'test_themes.cjs', '.github/workflows/refresh-sermons.yml']
@@ -43,4 +44,3 @@ jobs:
             git commit -m "Refresh sermon catalog"
             git push
           fi
-# Manual refresh requested 2026-11-16 — recheck latest Apple and Spotify episode links
