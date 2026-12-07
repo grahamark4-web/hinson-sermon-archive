@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-11-30T17:03:17.967560+00:00",
+  "updatedAt": "2026-12-07T17:14:01.183695+00:00",
   "source": "https://www.hinsonchurch.org/sermonindex",
   "sermons": [
+    {
+      "id": "6b15ee1098271d48b1aeda23",
+      "title": "He Came From Judah | Genesis 49:8-10",
+      "date": "2026-12-06",
+      "speaker": "Michael Lawrence",
+      "passages": [
+        {
+          "book": "Genesis",
+          "reference": "Genesis 49:8-10"
+        }
+      ],
+      "books": [
+        "Genesis"
+      ],
+      "series": [],
+      "url": "https://www.hinsonchurch.org/oursermons/2026-11-29-ljkpx",
+      "audio": "https://static1.squarespace.com/static/5a3989e82278e7f8d47f13a2/t/6b15eee3ea62ef3331999428/1796599558622/hsm20261206.mp3",
+      "legacyAudio": false
+    },
     {
       "id": "6b0cafd91f90433035042439",
       "title": "He Came From Abraham | Genesis 12:1-9",
@@ -18,7 +37,7 @@
       ],
       "series": [],
       "url": "https://www.hinsonchurch.org/oursermons/2026-11-29",
-      "audio": "https://static1.squarespace.com/static/5a3989e82278e7f8d47f13a2/t/6b0cb206067bf34661b9634c/1795994189565/hnsn20261129.mp3",
+      "audio": "https://static1.squarespace.com/static/5a3989e82278e7f8d47f13a2/t/6b0cb206067bf34661b9634c/1796599312139/hnsn20261129.mp3",
       "legacyAudio": false
     },
     {
